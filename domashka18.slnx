@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="domashka18.vcxproj" Id="4de7beae-4d7b-440c-9c03-5f3767e6e859" />
+</Solution>
